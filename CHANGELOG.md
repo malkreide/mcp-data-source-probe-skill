@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Archiviert — der Skill ist nach `mcp-audit` gezogen
+
+Dieses Repository ist **archiviert und schreibgeschützt**. Der Skill liegt jetzt unter
+[`skills/mcp-data-source-probe/`](https://github.com/malkreide/mcp-audit-skill/tree/main/skills/mcp-data-source-probe), seine Prüfungen laufen als
+Suite `probe`, und seine Einträge gehen in
+[`skills/mcp-data-source-probe/CHANGELOG.md`](https://github.com/malkreide/mcp-audit-skill/blob/main/skills/mcp-data-source-probe/CHANGELOG.md)
+weiter. Der letzte hier geschnittene Release ist **v1.7.0**.
+
+Die Workflows sind in diesem Commit entfernt: Ein archiviertes Repository fährt
+keine mehr, und stehenzulassen hiesse, rote Läufe auf einem eingefrorenen Baum
+zu hinterlassen. Was von ihnen weiter gebraucht wird, ist vorher mitgezogen
+worden — die Inventur dazu steht im Merge-Plan unter 4.2o.
+
+Warum überhaupt: [`docs/consolidation/MERGE-PLAN.md`](https://github.com/malkreide/mcp-audit-skill/blob/main/docs/consolidation/MERGE-PLAN.md).
+
 ### Hinzugefügt — Check 18: die ruff auf dem PATH ist die gepinnte
 
 Check 16 vergleicht den Pin in `.github/workflows/ci.yml` mit der `rev` in
